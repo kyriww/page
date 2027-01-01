@@ -78,3 +78,11 @@ hr { height: 1px; border-style: none; color: #d0d0d0; background-color: #C0C0C0;
 #footer .right  { float: right; text-align: right; background: #FFF; }
 #footer a { text-decoration: none; background: #FFF }
 	
+.post img {
+	max-width: 100%;
+	display: block;
+}
+
+.post-preview img {
+	display: none;
+}
