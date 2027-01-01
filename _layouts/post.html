@@ -1,0 +1,12 @@
+---
+layout: default
+---
+
+<h3><span> {{ page.title }} </span></h3>
+{{ content }}
+<div id="menu" style="margin-top: 35px">
+    <a href="/" title="home"><img src="/images/lm-li.gif">HOME</a>
+</div>
+<div class="date">
+    {{ page.date | date: "%Y %b %d - %H:%M"}}
+</div>
